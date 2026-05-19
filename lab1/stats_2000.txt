@@ -1,0 +1,6 @@
+===== Matrix Multiplication Statistics =====
+Matrix size: 2000x2000
+Execution time: 21674.33 ms
+Total operations: 16000000000
+Performance: 0.74 MFLOPS
+============================================
