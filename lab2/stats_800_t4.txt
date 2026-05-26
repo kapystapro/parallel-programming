@@ -1,0 +1,7 @@
+===== OpenMP Matrix Multiplication Statistics =====
+Matrix size: 800x800
+Number of threads: 4
+Execution time: 116.77 ms
+Total operations: 1024000000
+Performance: 8.77 MFLOPS
+===================================================
