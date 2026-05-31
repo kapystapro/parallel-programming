@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "lab1",
+			"path": "."
+		},
+		{
+			"name": "parallel-programming",
+			"path": "../../../parallel-programming/parallel-programming"
+		}
+	],
+	"settings": {}
+}
